@@ -1,4 +1,4 @@
-ARG VARIANT="1.17-bullseye"
+ARG VARIANT="1.27-bullseye"
 FROM mcr.microsoft.com/vscode/devcontainers/go:0-${VARIANT}
 
 # ARG NODE_VERSION="none"
